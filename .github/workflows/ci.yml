@@ -1,0 +1,19 @@
+name: Local lab regression
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies if present
+        run: |
+          if [ -f requirements.txt ]; then python -m pip install -r requirements.txt; fi
+      - name: Regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Reproduce experiment
+        run: python experiment.py --output outputs/samples

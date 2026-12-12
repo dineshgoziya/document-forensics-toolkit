@@ -1,0 +1,133 @@
+{
+  "documents": 40,
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "dimensions": [
+    320,
+    224
+  ],
+  "block_size": 16,
+  "thresholds": {
+    "ela": 4,
+    "reference": 8
+  },
+  "positive_definition": "At least half of block covered by known injected edit mask",
+  "aggregate": {
+    "ela": {
+      "tp": 35,
+      "fp": 67,
+      "tn": 11053,
+      "fn": 45,
+      "precision": 0.343137,
+      "recall": 0.4375,
+      "f1": 0.384615,
+      "false_positive_rate": 0.006025
+    },
+    "reference": {
+      "tp": 40,
+      "fp": 0,
+      "tn": 11120,
+      "fn": 40,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.666667,
+      "false_positive_rate": 0.0
+    }
+  },
+  "by_kind": {
+    "ela": {
+      "clean": {
+        "tp": 0,
+        "fp": 23,
+        "tn": 2777,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.008214
+      },
+      "benign_reencode": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 2800,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.0
+      },
+      "strong": {
+        "tp": 30,
+        "fp": 22,
+        "tn": 2738,
+        "fn": 10,
+        "precision": 0.576923,
+        "recall": 0.75,
+        "f1": 0.652174,
+        "false_positive_rate": 0.007971
+      },
+      "subtle": {
+        "tp": 5,
+        "fp": 22,
+        "tn": 2738,
+        "fn": 35,
+        "precision": 0.185185,
+        "recall": 0.125,
+        "f1": 0.149254,
+        "false_positive_rate": 0.007971
+      }
+    },
+    "reference": {
+      "clean": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 2800,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.0
+      },
+      "benign_reencode": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 2800,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.0
+      },
+      "strong": {
+        "tp": 40,
+        "fp": 0,
+        "tn": 2760,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0
+      },
+      "subtle": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 2760,
+        "fn": 40,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.0
+      }
+    }
+  }
+}

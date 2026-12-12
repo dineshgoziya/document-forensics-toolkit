@@ -1,0 +1,14 @@
+test_clean_mask (test_forensics.ForensicsTests.test_clean_mask) ... ok
+test_ela_dimensions_and_mode (test_forensics.ForensicsTests.test_ela_dimensions_and_mode) ... ok
+test_fixture_deterministic (test_forensics.ForensicsTests.test_fixture_deterministic) ... ok
+test_localized_difference (test_forensics.ForensicsTests.test_localized_difference) ... ok
+test_metric_math (test_forensics.ForensicsTests.test_metric_math) ... ok
+test_partial_blocks (test_forensics.ForensicsTests.test_partial_blocks) ... ok
+test_same_reference_zero (test_forensics.ForensicsTests.test_same_reference_zero) ... ok
+test_size_mismatch (test_forensics.ForensicsTests.test_size_mismatch) ... ok
+test_threshold_validation (test_forensics.ForensicsTests.test_threshold_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.466s
+
+OK
